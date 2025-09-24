@@ -3,7 +3,7 @@
 using namespace std;
 int main() {
     
-int n=7;
+int n;
 int pirmais=0;
 int otrais=1;
 
